@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: boder-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(image.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.container{
+    width: 350px;
+    padding: 40px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    text-align: center;
+    color: blanchedalmond;
+}
+h2{
+    margin-bottom: 25px;
+    color: blue;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.input-box input{
+    width: 100px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+#togglePassword{
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: white;
+}
+.strength-bar{
+    height: 10px;
+    width: 100%;
+    background: rgba(255,255,255,0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+#strength{
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+#message{
+    font-weight: bold;
+}
+.container:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,183,255,0.8),
+                0 0 40px rgba(0,183,255,0.6),
+                0 0 60px rgba(0,183,255,0.4);
+    transition: 0.4s ease;
+}
